@@ -1,0 +1,42 @@
+name: Audit Neiva directions and stops
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-directions.yml'
+      - 'scripts/audit_directions.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-stop-review
+          run-id: 48375510904
+          github-token: ${{ github.token }}
+          path: stop-review
+      - name: Audit road direction and candidate stop sequence
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
+          python -m py_compile scripts/audit_directions.py
+          python scripts/audit_directions.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-direction-review
+          path: direction-review/
+          if-no-files-found: warn
