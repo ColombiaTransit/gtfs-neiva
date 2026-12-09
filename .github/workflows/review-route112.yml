@@ -1,0 +1,48 @@
+name: Review Neiva route 112 and stop gaps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/review-route112.yml'
+      - 'scripts/review_route112.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-direction-review
+          run-id: 48380561641
+          github-token: ${{ github.token }}
+          path: direction-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-shape-review
+          run-id: 48374130843
+          github-token: ${{ github.token }}
+          path: shape-review
+      - name: Review route 112 and gap candidates
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
+          python -m py_compile scripts/review_route112.py
+          python scripts/review_route112.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-targeted-review
+          path: targeted-review/
+          if-no-files-found: warn
