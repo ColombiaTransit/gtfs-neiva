@@ -13,3 +13,6 @@ Source: [archive recovery run 48364359988](https://github.com/ColombiaTransit/gt
 - No current service frequencies confirmed. Text descriptions and map geometry must be reconciled with subsequent resolutions.
 
 Run the Process SETP MIGO archive workflow to extract the descriptions and attempt public My Maps KML exports. Output is an Actions artifact, not a published GTFS. The original source artifact is temporary; the workflow currently references its run ID. Review rights, currentness, direction, geometry and stop inventory before any feed publication.
+
+## My Maps export test
+[Process run 48367536719](https://github.com/ColombiaTransit/gtfs-neiva/actions/runs/48367536719) completed successfully, but all 18 KML requests returned HTTP 404 (17 routes and one stop map). The 17 route descriptions were extracted. The user also reports 404 on the map viewer pages. Do not treat the map IDs as recoverable geometries. Next: check archived Google-hosted map URLs, then reconstruct routes from historical itinerary descriptions and map images using OSM/GraphHopper; seek official stop inventory independently. No verified shapes yet.
