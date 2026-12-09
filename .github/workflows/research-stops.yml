@@ -1,0 +1,25 @@
+name: Research Neiva stops
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-stops.yml'
+      - 'scripts/research_osm_stops.py'
+permissions:
+  contents: read
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Overpass
+        env:
+          OVERPASS_URL: ${{ vars.OVERPASS_URL }}
+        run: python3 scripts/research_osm_stops.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-osm-stop-inventory
+          path: osm-stops/
