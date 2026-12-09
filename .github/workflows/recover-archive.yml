@@ -1,6 +1,12 @@
 name: Recover SETP MIGO archive
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/recover-archive.yml'
+      - 'scripts/download_archive.py'
+      - 'research/setpmigo/cdx.json'
 permissions:
   contents: read
 jobs:
