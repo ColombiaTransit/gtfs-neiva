@@ -1,0 +1,34 @@
+name: Compare Neiva shapes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/compare-shapes.yml'
+      - 'scripts/compare_shapes.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: infobusetas-neiva-research
+          run-id: 48370249927
+          github-token: ${{ github.token }}
+          path: infobusetas-research
+      - run: python scripts/compare_shapes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-shape-review
+          path: shape-review/
+          if-no-files-found: warn
