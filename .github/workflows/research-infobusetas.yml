@@ -1,0 +1,28 @@
+name: Research InfoBusetas Neiva
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-infobusetas.yml'
+      - 'scripts/probe_infobusetas.py'
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and compare Neiva routes
+        run: python scripts/probe_infobusetas.py
+      - name: Upload source and comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: infobusetas-neiva-research
+          path: infobusetas-research/
+          if-no-files-found: warn
