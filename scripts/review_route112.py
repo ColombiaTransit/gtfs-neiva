@@ -1,7 +1,7 @@
 """Research-only route 112 proposals and stop-gap triage; never change source shapes."""
 import csv, json, math, os
 from collections import Counter, defaultdict
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlencode
 from urllib.error import HTTPError
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from pyproj import Transformer
@@ -22,16 +22,17 @@ def request(points):
     base=os.environ.get("GRAPHHOPPER_URL","").strip().rstrip("/")
     if urlsplit(base).scheme!="https":raise RuntimeError("GraphHopper HTTPS endpoint not configured")
     url=base if base.endswith("/route") else base+"/route"
-    headers={"Content-Type":"application/json","Accept":"application/json",
-             "User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-    if not all(os.environ.get(k) for k in ("CF_ACCESS_CLIENT_ID","CF_ACCESS_CLIENT_SECRET")):
-        raise RuntimeError("Cloudflare Access service-token credentials are not both configured")
-    for k in ("CF_ACCESS_CLIENT_ID","CF_ACCESS_CLIENT_SECRET"):
-        if os.environ.get(k):headers[k.replace("_","-")]=os.environ[k]
-    payload={"profile":"bus","points":points,"points_encoded":False,"instructions":False,"calc_points":True}
+    # Same GET interface as Cartagena; GraphHopper is not behind the
+    # Overpass Cloudflare Access service-token policy.
+    headers={"Accept":"application/json",
+             "User-Agent":"ColombiaTransit-gtfs-neiva/1.0 (+https://github.com/ColombiaTransit/gtfs-neiva)"}
+    # GET point parameters are latitude,longitude; source coordinates are lon,lat.
+    params=[("point", f"{lat:.6f},{lon:.6f}") for lon,lat in points]
+    params += [("profile","bus"),("points_encoded","false"),
+               ("instructions","false"),("calc_points","true")]
     try:
-        req=Request(url,data=json.dumps(payload).encode(),headers=headers,method="POST")
-        with build_opener(NoRedirect()).open(req,timeout=240) as r:data=json.load(r)
+        req=Request(url+"?"+urlencode(params),headers=headers,method="GET")
+        with build_opener(NoRedirect()).open(req,timeout=60) as r:data=json.load(r)
         p=data["paths"][0]
         if len(p["points"]["coordinates"])<2:raise ValueError("Empty route")
         return p
