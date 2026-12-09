@@ -1,0 +1,39 @@
+name: Process SETP MIGO archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/process-archive.yml'
+      - 'scripts/process_archive.py'
+      - 'research/setpmigo/maps.csv'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTML parser
+        run: pip install beautifulsoup4==4.13.4
+      - name: Retrieve recovered archive
+        uses: actions/download-artifact@v4
+        with:
+          name: setpmigo-archive
+          run-id: 48364359988
+          github-token: ${{ github.token }}
+          path: archive
+      - name: Extract route descriptions and fetch KML
+        run: python scripts/process_archive.py
+      - name: Upload processed research
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: setpmigo-processed
+          path: processed/
+          if-no-files-found: warn
