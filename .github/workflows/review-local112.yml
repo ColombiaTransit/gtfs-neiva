@@ -1,0 +1,46 @@
+name: Review Neiva 112 local corrections
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/review-local112.yml'
+      - 'scripts/review_local112.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-direction-review
+          run-id: 48380561641
+          github-token: ${{ github.token }}
+          path: direction-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: setpmigo-processed
+          run-id: 48367536719
+          github-token: ${{ github.token }}
+          path: processed
+      - name: Review local corrections
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+        run: |
+          if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
+          python -m py_compile scripts/review_local112.py
+          python scripts/review_local112.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-local112-review
+          path: local112-review/
+          if-no-files-found: warn
