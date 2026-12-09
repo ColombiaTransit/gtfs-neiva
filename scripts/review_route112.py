@@ -2,6 +2,7 @@
 import csv, json, math, os
 from collections import Counter, defaultdict
 from urllib.parse import urlsplit
+from urllib.error import HTTPError
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from pyproj import Transformer
 from shapely.geometry import LineString
@@ -21,18 +22,28 @@ def request(points):
     base=os.environ.get("GRAPHHOPPER_URL","").strip().rstrip("/")
     if urlsplit(base).scheme!="https":raise RuntimeError("GraphHopper HTTPS endpoint not configured")
     url=base if base.endswith("/route") else base+"/route"
-    headers={"Content-Type":"application/json","Accept":"application/json"}
+    headers={"Content-Type":"application/json","Accept":"application/json",
+             "User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+    if not all(os.environ.get(k) for k in ("CF_ACCESS_CLIENT_ID","CF_ACCESS_CLIENT_SECRET")):
+        raise RuntimeError("Cloudflare Access service-token credentials are not both configured")
     for k in ("CF_ACCESS_CLIENT_ID","CF_ACCESS_CLIENT_SECRET"):
         if os.environ.get(k):headers[k.replace("_","-")]=os.environ[k]
     payload={"profile":"bus","points":points,"points_encoded":False,"instructions":False,"calc_points":True}
     try:
         req=Request(url,data=json.dumps(payload).encode(),headers=headers,method="POST")
-        with build_opener(NoRedirect()).open(req,timeout=180) as r:data=json.load(r)
+        with build_opener(NoRedirect()).open(req,timeout=240) as r:data=json.load(r)
         p=data["paths"][0]
         if len(p["points"]["coordinates"])<2:raise ValueError("Empty route")
         return p
+    except HTTPError as exc:
+        # Do not log request headers, response body, redirect URL or credentials.
+        cf=bool(exc.headers.get("CF-Ray"))
+        challenge=exc.headers.get("cf-mitigated","").lower()=="challenge"
+        content_type=exc.headers.get("Content-Type","").split(";")[0]
+        content_type=content_type if content_type in ("text/html","application/json","text/plain") else "other"
+        raise RuntimeError(f"GraphHopper HTTP {exc.code}; Cloudflare edge={cf}; challenge={challenge}; content_type={content_type}") from None
     except Exception as exc:
-        raise RuntimeError(f"GraphHopper request failed: {type(exc).__name__} HTTP {getattr(exc,'code','n/a')}") from None
+        raise RuntimeError(f"GraphHopper request failed: {type(exc).__name__}") from None
 def main():
     OUT.mkdir(exist_ok=True)
     rr=read(ROOT/"direction-review/provisional_stop_patterns.csv")
