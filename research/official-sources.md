@@ -46,3 +46,7 @@ Municipal introduction describes a planned gradual service window Mon–Sat 05:0
 - Institutional contact: info@setpneiva.gov.co.
 
 Next: inspect archive HTML and map links, verify 948/949 and 112, search SECOP stop inventory annexes, obtain four full resolutions, reconcile current routes and operators. No shapes or schedules verified yet.
+
+## Procurement leads
+- [Licitación 067 de 2023](https://www.setpneiva.gov.co/dependencias/juridica-contratacion/licitaciones-publicas-2023): construction and installation of stops and terminals. [Contract record](https://siaobserva.auditoria.gov.co/guess/cto_ficha_resumen_guess.aspx?idc=8485397). 2024 handover report p.22 confirms contract 067 and supervision contract 068, both dated 2023-05-04. Seek stop inventory, technical annexes and as-built surveys.
+- [Concurso de méritos 132 de 2023](https://www.setpneiva.gov.co/dependencias/juridica-contratacion/concurso-de-meritos-abierto-2023): detailed operational model update. [Contract record](https://siaobserva.auditoria.gov.co/guess/cto_ficha_resumen_guess.aspx?idc=8947049). Seek final deliverables including route geometry, demand, headways and running times. Same listing identifies 080 (technology annex update) and 129 (financial model). SIA Observa records were inaccessible via web retrieval; annexes not yet obtained.
