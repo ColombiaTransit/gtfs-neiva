@@ -1,0 +1,92 @@
+{
+  "status": "editor_draft_estimated_not_verified",
+  "approved_date": "2026-12-10",
+  "timezone": "America/Bogota",
+  "calendar_start": "2026-12-10",
+  "calendar_end": "2027-12-31",
+  "commercial_speed_kmh": 18,
+  "calendar_holidays": "CO",
+  "service_profiles": {
+    "weekday": {
+      "days": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "bands": [
+        [
+          "05:00",
+          "06:00",
+          10
+        ],
+        [
+          "06:00",
+          "09:00",
+          8
+        ],
+        [
+          "09:00",
+          "16:00",
+          10
+        ],
+        [
+          "16:00",
+          "19:00",
+          8
+        ],
+        [
+          "19:00",
+          "22:00",
+          10
+        ]
+      ]
+    },
+    "saturday": {
+      "days": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "bands": [
+        [
+          "05:00",
+          "22:00",
+          10
+        ]
+      ]
+    },
+    "sunday_holiday": {
+      "days": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bands": [
+        [
+          "05:00",
+          "20:00",
+          15
+        ]
+      ]
+    }
+  },
+  "notes": [
+    "User approved provisional work windows and frequencies on 2026-12-10.",
+    "Peak boundaries 06:00–09:00 and 16:00–19:00 assumed, as is 18 km/h overall speed including dwell.",
+    "Frequency bands refer to departures from first mapped stop, not confirmed terminal dispatches; end exclusive.",
+    "All 17 archived routes use same profile for editor review; no verified route-level timetables.",
+    "Colombian holidays from python-holidays; Sunday/holiday service replaces weekday or Saturday service."
+  ]
+}
