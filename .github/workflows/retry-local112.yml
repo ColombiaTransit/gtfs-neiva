@@ -1,0 +1,46 @@
+name: Retry Neiva 112 remaining zones
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/retry-local112.yml'
+      - 'scripts/retry_local112.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-direction-review
+          run-id: 48380561641
+          github-token: ${{ github.token }}
+          path: direction-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-local112-review
+          run-id: 48406232570
+          github-token: ${{ github.token }}
+          path: local112-review
+      - name: Retry remaining zones
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+        run: |
+          if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
+          python -m py_compile scripts/retry_local112.py
+          python scripts/retry_local112.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-local112-retry
+          path: local112-retry/
+          if-no-files-found: warn
