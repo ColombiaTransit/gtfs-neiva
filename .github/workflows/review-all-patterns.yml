@@ -1,0 +1,48 @@
+name: Review Neiva complete stop patterns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/review-all-patterns.yml'
+      - 'scripts/review_all_patterns.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-local112-final-review
+          run-id: 48481405013
+          github-token: ${{ github.token }}
+          path: local112-final-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-direction-review
+          run-id: 48380561641
+          github-token: ${{ github.token }}
+          path: direction-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-stop-review
+          run-id: 48375510904
+          github-token: ${{ github.token }}
+          path: stop-review
+      - run: |
+          python -m py_compile scripts/review_all_patterns.py
+          python scripts/review_all_patterns.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neiva-complete-pattern-review
+          path: patterns-review/
+          if-no-files-found: warn
