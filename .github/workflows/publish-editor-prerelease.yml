@@ -1,0 +1,68 @@
+name: Publish Neiva editor prerelease
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-editor-prerelease.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: neiva-editor-prerelease-v0.1.0-alpha.1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: neiva-editor-gtfs
+          run-id: 48483415641
+          github-token: ${{ github.token }}
+          path: release-input
+      - name: Check the exact validated editor build
+        run: |
+          python - <<'PY'
+          import json, pathlib, zipfile
+          p=pathlib.Path('release-input')
+          d=json.loads((p/'build-summary.json').read_text())
+          assert d['routes']==17 and d['shapes']==34 and d['stops']==578
+          assert d['original_stop_pattern_pairs']==1479
+          for name in ['report.json','system_errors.json']:
+              report=json.loads((p/'validation'/name).read_text())
+              assert not any(n.get('severity')=='ERROR' for n in report['notices']), report
+              if name=='system_errors.json': assert not report['notices']
+          with zipfile.ZipFile(p/'gtfs-neiva-editor-draft.zip') as z:
+              assert z.testzip() is None
+          PY
+      - name: Publish explicitly non-production prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cat > notes.md <<'EOF'
+          First editor-review GTFS draft for Neiva, Huila, Colombia.
+
+          - 17 routes, 34 working shapes, 578 stop candidates, 1,479 provisional stop-pattern associations.
+          - 86 unused stops intentionally retained for manual editing.
+          - Estimated service: Mon–Fri 05:00–22:00, 8-minute peak / 10-minute off-peak; Saturday 05:00–22:00 every 10 minutes; Sundays and Colombian national holidays 05:00–20:00 every 15 minutes.
+          - Estimated running times at 18 km/h; provisional stop names and route/operator assignments. Calendar through 2027-12-31.
+          - MobilityData validator v9.0.1: no errors, 189 warnings (86 unused stops, 102 missing recommended fields, 1 missing feed contact).
+          
+          **For editor review only. Not an official timetable, not suitable for journey planning. Source reuse rights are not yet confirmed.** Source provenance and limitations are documented in the repository. This prerelease is not marked latest.
+
+          Build: https://github.com/ColombiaTransit/gtfs-neiva/actions/runs/48483415641
+          EOF
+          if gh release view v0.1.0-alpha.1 >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite the archived build."
+            exit 0
+          fi
+          gh release create v0.1.0-alpha.1 \
+            release-input/gtfs-neiva-editor-draft.zip \
+            release-input/build-summary.json \
+            release-input/validation/report.json \
+            release-input/validation/report.html \
+            --target 92e2fdc830f44072c37a426bceabda2afe750386 \
+            --title "Neiva GTFS v0.1.0-alpha.1 — editor review" \
+            --prerelease --latest=false --notes-file notes.md
