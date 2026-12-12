@@ -32,3 +32,18 @@ https://www.setpneiva.gov.co/images/pdf/Informes/Informe-de-Gestin-2025.pdf#page
 ## Next step / decision
 
 Keep existing 34 geometry and 1479 stop-direction candidate associations unchanged; user will review stop patterns in editor. No public timetable generated. Obtain products 2/4/6, complete 050/051/070/071 and subsequent amendments, current plans de rodamiento or REGISTEL aggregated dispatch records. Request route/variant, operating day type, first/last dispatch, time band, scheduled headway, fleet and effective dates. 8/10 min may be used as explicitly estimated editor test profile if chosen, not as verified live schedule; Sunday start, weekend headways and peak bands remain unknown. No extra two routes added without identification and evidence of operation.
+
+## Update 2026-12-12 — national rollout plan and remaining information request
+
+CONPES 4178, approved 23 December 2025, printed p.42, describes the 2024 operational design: 19 routes, 247 vehicles including reserve, 98% urban coverage; planned phased implementation, 60% of the routes by the end of 2026 and complete operation in the first half of 2027. These are formal design and rollout targets, not observed service. The 247-vehicle figure is distinct from the 234/240-vehicle figures in earlier documents. The PDF text was accessible but the page-image endpoint failed, so the passage is text-verified only.
+Source: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4178.pdf#page=42
+
+Municipal announcement dated 24 September 2026 describes continued discussions with MinTransporte about formal SETP operation and recovering service in underserved areas. It does not identify which 19 routes are operating or their timetables.
+Source: https://alcaldianeiva.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/Alcalde-Germ%C3%A1n-Casagua-gestiona-ante-MinTransporte-en-pro-de-la-operaci%C3%B3n-del-SETP-de-Neiva.aspx
+
+The updated SETP ETLF document page lists three files for the earlier study, while its studies/research page lists five environmental plans. Neither listing exposes the final 2024 SAIP route or frequency tables. The current operations contact is operaciones@setpneiva.gov.co, with general contact info@setpneiva.gov.co.
+https://www.setpneiva.gov.co/dependencias/infraestructura-operaciones/estructuracion-tecnica-legal-financiera
+https://www.setpneiva.gov.co/dependencias/infraestructura-operaciones/estudios-e-investigaciones
+https://www.setpneiva.gov.co/dependencias/infraestructura-operaciones
+
+No reliable newer route-level frequency matrix, definitive 948/949 resolution or new operator allocation was found in this targeted search. Retain the 17-route editor snapshot and approved 8/10/15-minute test assumptions. Do not infer the two additional routes from historical design descriptions or encode phased operation as a verified timetable. See the draft information request in this directory.
