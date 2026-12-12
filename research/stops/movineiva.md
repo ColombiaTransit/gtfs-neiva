@@ -12,3 +12,7 @@ Verified directly through GitHub: FeatureCollection, 581 Point features, 578 dis
 No repository license identified in metadata or tree. Obtain permission and clarify original data provenance before redistribution. The public research repo stores links, methodology and aggregate metrics rather than copying the upstream dataset.
 
 Next: validate coordinates and deduplication, compare the two candidate shape sources, project stops onto each route in both directions with distance and side-of-road diagnostics; compare OSM names and IDs where available. Geometric proximity does not prove boarding permission. Do not generate imaginary stops, or infer names or assign stops to both directions automatically. Service windows and frequencies remain unresolved.
+
+## Reuse decision — 2026-12-12
+
+The project maintainer confirmed reuse is permitted for Neiva. Retain the above author, thesis, repository and commit attribution and applicable licensing obligations. The earlier license-search finding is retained as historical context, not a current release blocker. Archive only the frozen generator inputs needed to reproduce the editor draft; do not treat reuse permission as validation of stop assignments or service.
