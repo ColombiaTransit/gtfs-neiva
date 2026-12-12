@@ -6,7 +6,7 @@ Open data research towards a GTFS feed for urban public transport in Neiva, Huil
 
 17 routes, 34 working shapes, 578 stop candidates (492 provisionally linked, 86 unassigned), 1,479 stop-pattern associations. Geometry and stop assignments are frozen for manual review in Datatools. Route 949 retains the archived identifier pending resolution of the official 948/949 discrepancy.
 
-The [editor build workflow](https://github.com/ColombiaTransit/gtfs-neiva/actions/workflows/build-editor-gtfs.yml) produces `gtfs-neiva-editor-draft.zip` and MobilityData validator reports as an Actions artifact, not a public feed release.
+The [editor build workflow](https://github.com/ColombiaTransit/gtfs-neiva/actions/workflows/build-editor-gtfs.yml) produces `gtfs-neiva-editor-draft.zip` and MobilityData validator reports as an Actions artifact. The frozen [v0.1.0-alpha.1 prerelease](https://github.com/ColombiaTransit/gtfs-neiva/releases/tag/v0.1.0-alpha.1) contains the original ZIP and validation reports, with zero errors and 189 warnings (86 unused stops intentionally retained, 102 missing recommended fields and one missing feed contact). This is an editor-only release, not a production feed.
 
 ### Provisional service profile
 
@@ -28,4 +28,4 @@ User-approved draft service profile, not an official timetable. Peak hours 06:00
 - [Operating model research](research/service/operating-model.md)
 - [Editable service profile](data/service-profile.json)
 
-No verified current passenger timetable, official stop assignments, complete operator allocation or source reuse clearance. Do not publish this draft as a production GTFS. Research inputs are currently retrieved from pinned Actions artifacts; these expire, so the existing editor draft and source snapshots need to be retained by the maintainer before expiry.
+No verified current passenger timetable, official stop assignments, complete operator allocation or source reuse clearance. Do not publish this draft as a production GTFS. The original generation workflow uses pinned temporary Actions artifacts. They may expire; the complete original research input cannot be reconstructed from the GTFS alone. Preserve the underlying source snapshots separately with appropriate reuse permission. The [archived baseline verification workflow](.github/workflows/verify-editor-baseline.yml) downloads the permanent prerelease ZIP and build summary, checks both SHA-256 digests, verifies the 34 frozen stop sequences and all table counts, and reruns the same MobilityData 9.0.1 validator without requiring the original Actions artifacts. It does not regenerate or modify geometry, stop assignments, estimated service, or publish a new release. Manual Datatools review remains the next data-editing step.
