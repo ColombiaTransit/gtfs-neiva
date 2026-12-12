@@ -8,6 +8,7 @@ on:
       - 'scripts/generate_gtfs.py'
       - 'scripts/verify_reproduced_gtfs.py'
       - 'tests/test_verify_reproduced_gtfs.py'
+      - 'tests/test_generate_gtfs_source.py'
       - 'data/service-profile.json'
 permissions:
   contents: read
