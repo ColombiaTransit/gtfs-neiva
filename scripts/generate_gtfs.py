@@ -1,5 +1,5 @@
 """Build the estimated Neiva GTFS for editor review, not public distribution."""
-import csv, json, math, hashlib, zipfile
+import csv, json, math, hashlib, zipfile, os
 from collections import defaultdict
 from datetime import date
 import holidays
@@ -8,6 +8,18 @@ from compare_shapes import ROOT, PIN, fetch, line
 from review_route112 import INV, read
 
 OUT=ROOT/"build"
+SOURCE=Path(os.environ.get("NEIVA_SOURCE_DIR",str(ROOT)))
+
+def source_shape(name):
+    if SOURCE==ROOT:
+        return fetch(name)
+    raw=(SOURCE/"movineiva"/name).read_bytes()
+    summary=json.loads((SOURCE/"baseline-summary.json").read_text())
+    digest=hashlib.sha256(raw).hexdigest()
+    if digest!=summary["shape_source_sha256"][name]:raise ValueError(f"Archived source checksum mismatch: {name}")
+    data=json.loads(raw)
+    if data.get("type")!="FeatureCollection":raise ValueError(name)
+    return data["features"],digest
 def timecode(s):
     s=int(s)
     return f"{s//3600:02d}:{s//60%60:02d}:{s%60:02d}"
@@ -27,17 +39,17 @@ def main():
     profiles=cfg["service_profiles"];speed=cfg["commercial_speed_kmh"]/3.6
     if speed<=0 or end<start:raise ValueError("Invalid service parameters")
     patterns=defaultdict(list)
-    for r in read(ROOT/"patterns-review/provisional_stop_patterns.csv"):
+    for r in read(SOURCE/"patterns-review/provisional_stop_patterns.csv"):
         patterns[r["route_id"],r["direction_label"]].append(r)
     routes=sorted({r for r,d in patterns},key=int)
     if len(routes)!=17 or len(patterns)!=34 or sum(map(len,patterns.values()))!=1479:raise ValueError("Unexpected pattern snapshot")
-    inventory=read(ROOT/"stop-review/stop_inventory_review.csv")
+    inventory=read(SOURCE/"stop-review/stop_inventory_review.csv")
     stops={r["candidate_stop_id"]:r for r in inventory}
     used={r["candidate_stop_id"] for rs in patterns.values() for r in rs}
     if len(stops)!=578 or len(used)!=492 or not used<=stops.keys():raise ValueError("Unexpected stop snapshot")
-    decision=json.loads((ROOT/"local112-final-review/summary.json").read_text())
+    decision=json.loads((SOURCE/"local112-final-review/summary.json").read_text())
     if decision["ida_status"]!="all_zones_screened" or decision["ida_reverse_votes_after"]!=0 or decision["regreso_status"]!="all_zones_screened":raise ValueError("Unaccepted 112 geometry")
-    geompath=ROOT/"local112-final-review/review.geojson"
+    geompath=SOURCE/"local112-final-review/review.geojson"
     corrected={f["properties"]["direction"]:f["geometry"]["coordinates"] for f in json.loads(geompath.read_text())["features"] if f["properties"].get("kind")=="composite_research_only"}
     if set(corrected)!={"Ida","Regreso"}:raise ValueError("Missing corrected geometry")
     agency=[{"agency_id":"MIGO","agency_name":"MIGO - SETP Neiva (borrador)","agency_url":"https://www.setpneiva.gov.co/","agency_timezone":cfg["timezone"],"agency_lang":"es"}]
@@ -74,7 +86,7 @@ def main():
             if hint!="accepted_composite":raise ValueError("Wrong 112 orientation")
             g,n=line(corrected[d])
         else:
-            name=f"ruta{rid}{d}.geojson";fs,h=fetch(name);hashes[name]=h
+            name=f"ruta{rid}{d}.geojson";fs,h=source_shape(name);hashes[name]=h
             if len(fs)!=1 or fs[0]["geometry"]["type"]!="LineString":raise ValueError("Unexpected geometry")
             g,n=line(fs[0]["geometry"]["coordinates"])
             if hint=="reverse":g=LineString(list(g.coords)[::-1])
@@ -112,7 +124,7 @@ def main():
         for name in sorted(tables):z.write(folder/name,name)
     write_csv(OUT/"pattern-timing-review.csv",qa)
     write_csv(OUT/"colombian-holidays.csv",holiday_report)
-    summary={"status":cfg["status"],"routes":len(routes),"shapes":len(patterns),"stops":len(stops),"used_stops":len(used),"unused_stops":len(stops)-len(used),"original_stop_pattern_pairs":1479,"table_counts":{k:len(v) for k,v in tables.items()},"holiday_count":len(holiday_report),"holiday_library_version":holidays.__version__,"source_commit":PIN,"shape_source_sha256":hashes,"corrected_geometry_sha256":hashlib.sha256(geompath.read_bytes()).hexdigest(),"assumptions":cfg,"limitations":"Editor test only. Source rights, official names, agency/operator assignments and actual service are unverified. All stops preserved; no new stop assignments or geometry changes. Distances in meters; estimated frequency departures refer to first mapped stop. No production release."}
+    summary={"status":cfg["status"],"routes":len(routes),"shapes":len(patterns),"stops":len(stops),"used_stops":len(used),"unused_stops":len(stops)-len(used),"original_stop_pattern_pairs":1479,"table_counts":{k:len(v) for k,v in tables.items()},"holiday_count":len(holiday_report),"holiday_library_version":holidays.__version__,"source_commit":PIN,"source_snapshot":"source-editor-20261210" if SOURCE!=ROOT else "legacy_artifacts","shape_source_sha256":hashes,"corrected_geometry_sha256":hashlib.sha256(geompath.read_bytes()).hexdigest(),"assumptions":cfg,"limitations":"Editor test only. Source reuse confirmed by maintainer; official names, agency/operator assignments and actual service are unverified. All stops preserved; no new stop assignments or geometry changes. Distances in meters; estimated frequency departures refer to first mapped stop. No production release."}
     (OUT/"build-summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
     print(json.dumps({k:v for k,v in summary.items() if k not in ("shape_source_sha256","assumptions")},ensure_ascii=False,indent=2))
 if __name__=="__main__":main()

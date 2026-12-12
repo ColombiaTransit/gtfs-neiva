@@ -7,3 +7,7 @@ The source prerelease is an archive of only the exact generator inputs for v0.1.
 Sources: Actions artifacts 16371160182, 16320845693 and 16370543453 from runs 48481725377, 48375510904 and 48481405013 respectively; upstream shapes verified against the original build summary. All geometry, stop assignments and service assumptions remain frozen for manual Datatools review. Source rights confirmation does not verify actual routes, operating schedules, or boarding permission.
 
 The archive is separate from the existing editor prerelease and must not be marked latest. Its publication does not change the existing GTFS release. The generator should use this checksum-verified snapshot for future builds once archival success is confirmed.
+
+## Archive publication and regeneration
+
+The archive was successfully published in run 48992755752 at https://github.com/ColombiaTransit/gtfs-neiva/releases/tag/source-editor-20261210 . The ZIP SHA-256 is `92d7c1203cb8913575f401c4c8cabcd80296a25b7892fd6f0836e4ced70ce680`. The updated editor workflow downloads that pinned ZIP and verifies each internal file. It compares rebuilt CSV tables and frozen stop sequences against the original editor prerelease before running the canonical validator. No new release or route/stop edits are performed. The first reproduction run has not yet been verified.
