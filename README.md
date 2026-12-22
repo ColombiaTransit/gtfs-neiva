@@ -1,31 +1,43 @@
 # GTFS Neiva
 
-Open data research towards a GTFS feed for urban public transport in Neiva, Huila, Colombia (SETP MIGO).
+GTFS feed for MIGO, the city bus system (SETP) of Neiva, Huila, Colombia.
 
-## Editor draft
+**Download:** https://github.com/ColombiaTransit/gtfs-neiva/releases/latest/download/gtfs-neiva.zip
 
-17 routes, 34 working shapes, 578 stop candidates (492 provisionally linked, 86 unassigned), 1,479 stop-pattern associations. Geometry and stop assignments are frozen for manual review in Datatools. Route 949 retains the archived identifier pending resolution of the official 948/949 discrepancy.
+This feed is unofficial. It has 17 routes in both directions and 492 stops. **Headways, run times, stop names and the stops served by each route are estimates.** The [release notes](https://github.com/ColombiaTransit/gtfs-neiva/releases/latest) list all assumptions.
 
-The [editor build workflow](https://github.com/ColombiaTransit/gtfs-neiva/actions/workflows/build-editor-gtfs.yml) produces `gtfs-neiva-editor-draft.zip` and MobilityData validator reports as an Actions artifact. The frozen [v0.1.0-alpha.1 prerelease](https://github.com/ColombiaTransit/gtfs-neiva/releases/tag/v0.1.0-alpha.1) contains the original ZIP and validation reports, with zero errors and 189 warnings (86 unused stops intentionally retained, 102 missing recommended fields and one missing feed contact). This is an editor-only release, not a production feed.
+## Data
 
-### Provisional service profile
+| File | Contents |
+|---|---|
+| `data/routes.csv` | Route names, headsigns and former route numbers |
+| `data/service-profile.json` | Service hours, headways and speed |
+| `data/stop_names.csv` | Stop names, made from OpenStreetMap crossings with `scripts/name_stops.py`; can be corrected by hand |
+| `data/source/` | Archived route lines, stops and stop order; see [PROVENANCE.md](data/source/PROVENANCE.md) |
 
-| Day | Service window | Peak headway | Off-peak headway |
-|---|---|---|---|
-| Mon–Fri | 05:00–22:00 | 8 min | 10 min |
-| Saturday | 05:00–22:00 | — | 10 min |
-| Sunday and Colombian holidays | 05:00–20:00 | — | 15 min |
+## Building and releasing
 
-User-approved draft service profile, not an official timetable. Peak hours 06:00–09:00 and 16:00–19:00 and commercial speed 18 km/h are modeling assumptions. `holidays.country_holidays("CO")` generates Colombian national holidays; weekday and Saturday services are replaced with Sunday service on holidays. The calendar is set from 2026-12-10 through 2027-12-31 for editor testing. Frequency bands are approximate and refer to departures from the first mapped stop. Placeholder stop names are clearly labeled provisional. All 578 stops are retained for editor review, including the 86 currently unassigned.
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
+```
 
-## Research and provenance
+This writes `build/gtfs-neiva.zip`. The calendar covers three months from the build date; use `--start` for another date.
 
-- [Archived MIGO route inventory](research/setpmigo/maps.csv)
-- [Official-source research](research/official-sources.md)
-- [MoviNeiva geometry and stops](research/stops/movineiva.md)
-- [Route 112 geometry decision](research/stops/route112-geometry-decision.md)
-- [Complete stop pattern review](research/stops/complete-pattern-review.md)
-- [Operating model research](research/service/operating-model.md)
-- [Editable service profile](data/service-profile.json)
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-No verified current passenger timetable, official stop assignments or complete operator allocation. The maintainer confirmed source reuse on 12 December 2026; retain attribution and applicable licensing obligations. Do not publish this draft as a production GTFS. The editor build now uses the permanent [source snapshot](https://github.com/ColombiaTransit/gtfs-neiva/releases/tag/source-editor-20261210), published by the successful [archive workflow](https://github.com/ColombiaTransit/gtfs-neiva/actions/runs/48992755752). The source ZIP and internal files are checksum-verified; the original holiday library version is recovered from the pinned build summary. The build compares regenerated tables with the frozen prerelease (exact CSV bytes for the original service profile; unchanged geometry and stop-pattern sequences for deliberate profile changes). No expiring research artifacts or live MoviNeiva geometry downloads are required by the standard editor build. See [provenance and reuse decision](research/editor-source-snapshot.md). [Reproduction run #3](https://github.com/ColombiaTransit/gtfs-neiva/actions/runs/48993444739) passed on 12 December 2026: all ten GTFS CSV tables are byte-identical to the original prerelease, all seven unit tests passed, and canonical validation completed successfully. ZIP container metadata may differ. The [archived baseline verification workflow](.github/workflows/verify-editor-baseline.yml) downloads the permanent prerelease ZIP and build summary, checks both SHA-256 digests, verifies the 34 frozen stop sequences and all table counts, and reruns the same MobilityData 9.0.1 validator without requiring the original Actions artifacts. It does not regenerate or modify geometry, stop assignments, estimated service, or publish a new release. Manual Datatools review remains the next data-editing step.
+## Sources
+
+- **Lines and stops:** [MoviNeiva](https://repository.unad.edu.co/handle/10596/72684), Walter Alejandro González Silva, UNAD (2025). Reuse for this project was confirmed by the maintainer on 12 December 2026.
+- **Stop names:** © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+- **Research:** [official sources](research/official-sources.md), [operating model](research/service/operating-model.md), [archived MIGO routes](research/setpmigo/maps.csv), [MoviNeiva](research/stops/movineiva.md), [stop order](research/stops/complete-pattern-review.md) and [route 112](research/stops/route112-geometry-decision.md).
+
+The former MIGO website, setpmigo.com, no longer belongs to the operator and redirects to a gambling site. Use only the archived copies.
+
+The older prereleases `v0.1.0-alpha.1` and `source-editor-20261210` are drafts for editing, not feeds for passengers.
+
+## Next steps
+
+- Ask SETP Neiva for the current operating plan, with stops and headways per route. A [request](research/service/solicitud-informacion.md) is drafted.
+- Add the 2027 fares once they are published and the fare areas are clear.
+- Check stop names and the stops of each route locally.

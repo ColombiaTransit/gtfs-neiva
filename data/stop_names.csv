@@ -1,0 +1,579 @@
+stop_id,stop_name,basis
+movi-67dc5fa9291f,Calle 42B con Carrera 7,crossing
+movi-320a4883b6e8,Calle 52 con Carrera 9,crossing
+movi-ede4acbe0329,Troncal del Magdalena - Barrio Amborco,street and neighbourhood
+movi-3b1ca6617780,Calle 52 con Carrera 9,crossing
+movi-8e8f9e6fd75e,Calle 42B con Carrera 8,crossing
+movi-ccb6d00b49db,Troncal del Magdalena con Avenida Circunvalar,crossing
+movi-60c5f1fe0ca2,Calle 42B con Carrera 9,crossing
+movi-9d4dc697bb36,Carrera 10 con Calle 44,crossing
+movi-01c778c6db11,Carrera 10 con Calle 43A,crossing
+movi-6e731862b296,Carrera 10 con Calle 44,crossing
+movi-b9d51b25be69,Calle 43 con Carrera 10,crossing
+movi-58be3472a038,Carrera 10W con Avenida 26,crossing
+movi-ebac7f07f019,Carrera 10W con Calle 26D,crossing
+movi-bd4a56084c36,Carrera 10W con Calle 32,crossing
+movi-fdb1d2ef5993,Carrera 10W con Calle 31,crossing
+movi-a98bce5c7e08,Avenida 26 con Carrera 2W,crossing
+movi-66876a1e478b,Carrera 1 con Calle 43,crossing
+movi-e6876e5a0c69,Carrera 1 con Calle 37,crossing
+movi-e4c810dd46e6,Carrera 1 con Calle 33,crossing
+movi-da419f478f39,Carrera 1 con Calle 27,crossing
+movi-518874b71df2,Carrera 1 con Calle 29,crossing
+movi-9b36c9758720,Carrera 1 con Calle 44,crossing
+movi-96f684e85716,Carrera 1 con Carrera 2,crossing
+movi-998249db981b,Carrera 1 con Calle 48,crossing
+movi-7c9998835987,Carrera 2 con Carrera 1,crossing
+movi-ec756d7f17e4,Calle 52 con Carrera 1,crossing
+movi-830149e7d941,Carrera 1 con Calle 52,crossing
+movi-2211f5678586,Carrera 2 con Calle 27,crossing
+movi-65a9ed352160,Carrera 1 con Calle 56,crossing
+movi-bdc2c88e668f,Carrera 1 con Calle 56,crossing
+movi-cfc8295637c3,Carrera 2 con Calle 29,crossing
+movi-7113ec2b1c62,Carrera 1 con Calle 59,crossing
+movi-2f6111c75d74,Carrera 1 con Calle 60,crossing
+movi-c66ba0b9b94d,Carrera 1 con Calle 64A,crossing
+movi-61ca6f4eefd2,Carrera 1 con Calle 64A,crossing
+movi-b699c850ed5d,Carrera 2 con Calle 25,crossing
+movi-25a66bb0785f,Calle 58 con Calle 1A,crossing
+movi-72fb85406f43,Carrera 1 con Calle 69A,crossing
+movi-573f4a04eb35,Carrera 2 con Calle 25,crossing
+movi-1b73c4211d1a,Carrera 1 con Calle 68,crossing
+movi-ca6e0b240393,Avenida 26 con Carrera 5,crossing
+movi-9d3a8f0c954d,Carrera 1 con Calle 69A,crossing
+movi-10d2ab816768,Avenida 26 con Carrera 5,crossing
+movi-23500e94b907,Carrera 2 con Calle 22,crossing
+movi-5c3c4d572482,Carrera 2 con Calle 22,crossing
+movi-d3143da90069,Calle 71 con Calle 1A,crossing
+movi-e9fac91b8e08,Carrera 2 con Avenida La Toma,crossing
+movi-bc961ed3b997,Carrera 1D con Calle 59,crossing
+movi-c7a872d9eb35,Calle 70 con Calle 1A,crossing
+movi-b21b4674dcb2,Carrera 2 con Avenida La Toma,crossing
+movi-72bc46b0b9f5,Calle 63 con Carrera 1D,crossing
+movi-4015544a66d4,Carrera 2 con Calle 15,crossing
+movi-dcfd929f35d2,Calle 58 con Carrera 1E,crossing
+movi-b161c7b7e0f1,Carrera 2 con Calle 16,crossing
+movi-c465d82834a5,Carrera 2 con Calle 13,crossing
+movi-4f479f68be62,Calle 64 con Carrera 1C BIS,crossing
+movi-f5ed19db616c,Carrera 4 con Calle 18,crossing
+movi-4b1e1dd1faf4,Carrera 2 con Calle 13,crossing
+movi-4e74eae29be6,Calle 64 con Carrera 1C BIS,crossing
+movi-1847319a1ecb,Avenida Tenerife con Carrera 4,crossing
+movi-65088d6ea09a,Carrera 2 con Calle 10,crossing
+movi-abc0efbf5caa,Carrera 2 con Calle 10,crossing
+movi-d9c544d93b0b,Avenida 26 con Carrera 5B,crossing
+movi-565b00526327,Calle 70 con Calle 69A,crossing
+movi-c66beb774d16,Calle 71 con Carrera 1D,crossing
+movi-e54781d0bc97,Avenida 26 con Carrera 5B,crossing
+movi-f2f5701a23d4,Carrera 4 con Calle 15,crossing
+movi-f0a7ed0c7935,Carrera 6 con Calle 27,crossing
+movi-6880e2e9e060,Carrera 6 con Calle 27,crossing
+movi-830c5292d85c,Carrera 2 con Calle 8,crossing
+movi-8e4794b98ade,Carrera 5 con Calle 18,crossing
+movi-c36258fdba18,Carrera 2 con Calle 8,crossing
+movi-a71dd0d18fdf,Calle 12 con Carrera 4,crossing
+movi-c365e2511287,Calle 16 con Carrera 5,crossing
+movi-18712fcedb5b,Carrera 4 con Calle 13,crossing
+movi-62d404b5db60,Carrera 2 con Calle 7,crossing
+movi-cff4e2839a14,Carrera 2 con Calle 7,crossing
+movi-fa944dfdfd82,Carrera 5 con Calle 15,crossing
+movi-36c262da7bf4,Carrera 5 con Calle 15,crossing
+movi-ca79a1227315,Carrera 70A con Carrera 2,crossing
+movi-ffe562de8a4e,Carrera 5 con Calle 14,crossing
+movi-8266d9102070,Carrera 2 con Calle 6,crossing
+movi-df3a114bbcdf,Carrera 5 con Calle 15,crossing
+movi-b40e8224d85d,Calle 64 con Carrera 3,crossing
+movi-abe722db56ec,Calle 64 con Carrera 3,crossing
+movi-9cf6eba9663a,Carrera 5 con Calle 14,crossing
+movi-cf9521a38d74,Avenida 26 con Calle 44,crossing
+movi-48360f0531c2,Carrera 7 con Calle 31,crossing
+movi-e64fef1c6d0c,Carrera 5 con Calle 13,crossing
+movi-f48cad07db33,Carrera 7 con Calle 30,crossing
+movi-637eff9acace,Carrera 2 con Calle 73,crossing
+movi-9b3f7a0ecba1,Avenida 26 con Calle 44,crossing
+movi-e6a4432241d3,Calle 27 con Avenida 26,crossing
+movi-7833ab54f3a6,Carrera 5 con Calle 12,crossing
+movi-be14a8329c15,Carrera 5 con Calle 12,crossing
+movi-7ad54fa280d8,Avenida 26 con Calle 27,crossing
+movi-f773cab8aae3,Carrera 5 con Calle 12,crossing
+movi-7e5f318ccae3,Carrera 72A con Carrera 2,crossing
+movi-b42c17d5a18f,Carrera 5 con Calle 11,crossing
+movi-f0f27ab6a064,Avenida 26 con Calle 51,crossing
+movi-2c0e9cc99f48,Carrera 5 con Calle 11,crossing
+movi-94f91fa53675,Avenida 26 con Calle 51,crossing
+movi-322b1d4611b6,Avenida Carrera 7 con Calle 25,crossing
+movi-af51763fa5d4,Calle 11 con Carrera 5,crossing
+movi-133235ab0c0a,Carrera 2 con Carrera 75,crossing
+movi-71be48fe9f33,Calle 6 con Carrera 4,crossing
+movi-5d7778432410,Avenida Carrera 7 con Calle 25,crossing
+movi-72e7f21c30b8,Avenida 26 con Calle 28,crossing
+movi-37c54ce14c8c,Calle 34 con Carrera 8,crossing
+movi-06412352f46b,Avenida Carrera 7 con Calle 19,crossing
+movi-eb63e42e1fc6,Carrera 2 con Calle 74E,crossing
+movi-ad6033718f6b,Avenida 26 con Calle 29,crossing
+movi-6daa8124574c,Avenida 7 con Calle 57,crossing
+movi-50f3cba3e008,Calle 64 con Carrera 5A,crossing
+movi-d68981727f3f,Calle 64 con Carrera 5A,crossing
+movi-017b02124c3e,Avenida Carrera 7 con Calle 19,crossing
+movi-48a860034171,Avenida 26 con Calle 39,crossing
+movi-437972c1756c,Calle 12 con Carrera 6,crossing
+movi-441c58fc0834,Avenida Tenerife con Avenida Carrera 7,crossing
+movi-d5d33242cb0a,Avenida Tenerife con Carrera 7A,crossing
+movi-a2ec1e88b950,Calle 4 con Carrera 3,crossing
+movi-34cbe59eb3dd,Avenida 7 con Calle 57,crossing
+movi-d65ef71812d6,Avenida Carrera 7 con Calle 16A,crossing
+movi-e4db9d517859,Calle 75A con Carrera 2,crossing
+movi-6b6e4cc260d3,Vía San Pedro Plaza con Avenida 26,crossing
+movi-055538346010,Avenida Carrera 7 con Calle 16A,crossing
+movi-62433c508c70,Carrera 3 con Carrera 77,crossing
+movi-1e4a98f37fa6,Avenida Carrera 7 con Calle 15,crossing
+movi-791c101abc1f,Avenida 26 con Calle 34,crossing
+movi-1b76189ec5fc,Avenida 7 con Calle 63,crossing
+movi-0bf49ff140dd,Carrera 2 con Carrera 3,crossing
+movi-c067e8ee3bb8,Carrera 16 con Calle 49,crossing
+movi-a3e85de9df63,Avenida Carrera 7 con Calle 15,crossing
+movi-c73eb50e8aa8,Carrera 16 Bis con Calle 51,crossing
+movi-18c4fd10c966,Avenida 26 con Calle 34,crossing
+movi-2c9e32d62a94,Calle 11 con Avenida Carrera 7,crossing
+movi-6f7fa108f6ea,Avenida 7 con Calle 63,crossing
+movi-468a20dcb529,Avenida Carrera 7 con Calle 12,crossing
+movi-0bfa09cf0fd9,Avenida 7 con Calle 68,crossing
+movi-7f34554cc49d,Calle 6 con Carrera 5A,crossing
+movi-0d3e90a6903d,Carrera 3 con Carrera 79A,crossing
+movi-72781557fb79,Avenida 7 con Calle 68,crossing
+movi-e87c2b87648c,Avenida Carrera 7 con Calle 11,crossing
+movi-07f2c878e8c6,Carrera 70B con Avenida 7,crossing
+movi-23313e3df42e,Carrera 3 con Calle 79,crossing
+movi-350e1bfdfb21,Carrera 3 con Calle 82C,crossing
+movi-0653480e7162,Avenida Carrera 7 con Calle 9,crossing
+movi-23cd7a661013,Avenida Carrera 7 con Calle 9,crossing
+movi-19cbea8a5055,Calle 50 con Carrera 16B,crossing
+movi-1e1c51f67aa8,Carrera 16C con Calle 50,crossing
+movi-4ee11efab6c2,Carrera 5 con Calle 1G,crossing
+movi-4cd86ac302c3,Carrera 3 con Calle 81B,crossing
+movi-a503a7ab58df,Calle 4 con Carrera 6,crossing
+movi-dfe6b615bd30,Calle 4 con Carrera 6,crossing
+movi-85d8a9facf15,Avenida 7 con Calle 74B,crossing
+movi-e38b539b3164,Avenida 7 con Calle 74,crossing
+movi-fb6ec4d72eb5,Carrera 8F con Avenida 27,crossing
+movi-b89dcc5f9016,Avenida Carrera 7 con Calle 7,crossing
+movi-ed51ac14b122,Calle 8 con Carrera 7A,crossing
+movi-3a02237d2e15,Carrera 8G con Avenida 27,crossing
+movi-e6daad9fb8dc,Avenida Carrera 7 con Calle 6,crossing
+movi-1a4d13c31d95,Avenida Tenerife con Carrera 8B,crossing
+movi-fb5f3c0ca4bd,Avenida Tenerife con Carrera 8B,crossing
+movi-9c2c84023efe,Avenida Carrera 7 con Calle 5,crossing
+movi-3384e5c259b8,Carrera 4 con Calle 82B,crossing
+movi-48574a1dd9b2,Calle 76A con Avenida 7,crossing
+movi-17d8488dadad,Carrera 5 con Calle 10S,crossing
+movi-653810ebd9a5,Calle 81C con Calle 82,crossing
+movi-930714e8f3ca,Carrera 5 con Calle 9S,crossing
+movi-66edb7147fcb,Avenida 7 con Calle 76A,crossing
+movi-d788fe7a9df9,Carrera 5 con Calle 11S,crossing
+movi-0edbe5649112,Avenida Carrera 7 con Calle 3,crossing
+movi-3fc5712628ec,Carrera 5 con Calle 15 Sur,crossing
+movi-30a31be189dc,Carrera 5 con Calle 4S,crossing
+movi-33f51a7a886e,Carrera 5 con Calle 9S,crossing
+movi-f15fc8a1c273,Avenida 7 con Calle 80,crossing
+movi-41dc30390cd1,Avenida Carrera 7 con Calle 3,crossing
+movi-39f66273f2fd,Carrera 9 con Avenida La Toma,crossing
+movi-280957982f44,Carrera 5 con Calle 15 Sur,crossing
+movi-49f8d19abe29,Carrera 9 con Calle 12,crossing
+movi-4f9579f77768,Avenida 7 con Calle 80,crossing
+movi-9f1b38b141e0,Carrera 5 con Calle 23 Sur,crossing
+movi-806cad664a7a,Carrera 8 con Calle 4,crossing
+movi-5464fb0bac36,Calle 6 con Carrera 8,crossing
+movi-4a7dc6a5bd00,Calle 7 con Carrera 9,crossing
+movi-28a1b4a68f63,Avenida Carrera 7 con Calle 1G,crossing
+movi-e0535ccac333,Calle 5 con Carrera 8,crossing
+movi-78e778612042,Calle 82 con Calle 81D,crossing
+movi-35da588f048e,Carrera 5 con Calle 23 Sur,crossing
+movi-f6b16e02dcc2,Avenida Carrera 7 con Calle 1G,crossing
+movi-552760f328f4,Avenida 7 con Calle 82,crossing
+movi-aeb0b99aab3a,Calle 8 Sur con Carrera 6,crossing
+movi-8d1061f1e09f,Calle 50 con Carrera 18D,crossing
+movi-7c3ca8e6db2f,Calle 50 con Carrera 18D,crossing
+movi-db31f68da6ef,Avenida Tenerife con Carrera 12,crossing
+movi-06b0b38fc56f,Avenida 7 con Calle 83A,crossing
+movi-0b5a67a5096a,Avenida Tenerife con Carrera 12,crossing
+movi-9491dfbc229e,Avenida 7 con Calle 83A,crossing
+movi-3a12b20125d0,Calle 8 con Carrera 10,crossing
+movi-9acbd70b08d3,Avenida 7 con Calle 89,crossing
+movi-54bf89a5c752,Carrera 5 con Calle 25 Sur,crossing
+movi-b23198be9752,Avenida 7 con Calle 88,crossing
+movi-f5d3238c339f,Avenida Carrera 7 con Calle 4S,crossing
+movi-6558ff3ab0cc,Calle 2 con Carrera 9,crossing
+movi-02d4d477857b,Calle 2 con Carrera 10,crossing
+movi-7ca00cba527a,Carrera 5 con Calle 26 Sur,crossing
+movi-44323eaba122,Avenida Carrera 7 con Calle 4S,crossing
+movi-fcb718cd791d,Avenida Carrera 7 con Glorieta Las Antípodas,crossing
+movi-c38ebc3d462a,Avenida Carrera 7 con Glorieta Las Antípodas,crossing
+movi-601c55a7dd55,Carrera 10 con Calle 5S,crossing
+movi-0e702ccfe226,Avenida Tenerife con Carrera 14,crossing
+movi-b8ea421f5f1f,Avenida Tenerife con Carrera 16,crossing
+movi-71c30597ffc1,Calle 7 con Carrera 12,crossing
+movi-af9c64cde38c,Calle 5 con Carrera 11,crossing
+movi-057661c24d86,Calle 5 con Carrera 11,crossing
+movi-bd2f045283c6,Carrera 2 - Sector Sur,street and neighbourhood
+movi-77febe1beb77,Calle 50 con Carrera 20A,crossing
+movi-55aca4aca6c5,Avenida 7 - Barrio Alberto Galindo,street and neighbourhood
+movi-40a1c722da9c,Calle 50 con Carrera 20B,crossing
+movi-b526c31a236b,Calle 8 con Carrera 12,crossing
+movi-bd8c3183fdbc,Carrera 16 con Calle 25,crossing
+movi-009d034a5ea4,Carrera 2 - Sector Sur,street and neighbourhood
+movi-7c0f43f40729,Calle 5S con Carrera 10,crossing
+movi-682090bdcf3f,Carrera 16 con Calle 25,crossing
+movi-f3e919a94aee,Avenida 7 - Barrio Alberto Galindo,street and neighbourhood
+movi-c8058dd09c1a,Carrera 16 con Avenida Buganviles,crossing
+movi-1fda23810027,Carrera 16 con Avenida Buganviles,crossing
+movi-e8e1fb8e1867,Carrera 15 con Carrera 13,crossing
+movi-63645240dee3,Carrera 11 con Calle 6A Sur,crossing
+movi-ea2a187c2669,Carrera 15 con Carrera 13,crossing
+movi-4a6b2a3b7ce3,Carrera 5 con Calle 24S,crossing
+movi-bbc07721b35b,Carrera 11 con Calle 6A Sur,crossing
+movi-114334fdebba,Carrera 5 con Calle 24S,crossing
+movi-ef0e397d0a70,Calle 5 con Carrera 13,crossing
+movi-fbabc946737c,Calle 5 con Carrera 13,crossing
+movi-5a31b77fa5ec,Calle 50 con Carrera 22,crossing
+movi-a8621cace757,Calle 8 con Carrera 14,crossing
+movi-cea64bcc06b8,Calle 50 con Carrera 23,crossing
+movi-c6b621d951f9,Calle 2 con Carrera 13,crossing
+movi-229061924b9f,Calle 7 con Carrera 14,crossing
+movi-ca601ce1d508,Calle 2 con Carrera 14,crossing
+movi-9f6d95990ce2,Carrera 2 - Sector Sur,street and neighbourhood
+movi-04b681bd4b7b,Carrera 16 con Calle 11,crossing
+movi-aa47e2861a7f,Carrera 16 con Calle 11,crossing
+movi-c64549f9ce22,Carrera 15 con Carrera 18A,crossing
+movi-67e06655af5e,Carrera 2 - Sector Sur,street and neighbourhood
+movi-36754d592669,Carrera 18A con Carrera 15,crossing
+movi-22e118e63219,Carrera 11 con Calle 16S,crossing
+movi-d39b86f35304,Carrera 13 con Diagonal 11A Sur,crossing
+movi-80f0e50b8c69,Carrera 16 con Calle 8,crossing
+movi-827175f39d72,Carrera 15 con Calle 1G,crossing
+movi-3b2b3479e6d9,Carrera 11 con Calle 20A Sur,crossing
+movi-d6a67e6988c1,Carrera 15 con Calle 1G,crossing
+movi-d452615d68e0,Carrera 15 con Calle 2A,crossing
+movi-367b2a6ac512,Troncal del Magdalena con Carrera 5,crossing
+movi-3b4257290e68,Carrera 15 con Calle 2A,crossing
+movi-30df92666901,Calle 11 con Carrera 17,crossing
+movi-43d35486c105,Calle 51 con Carrera 24,crossing
+movi-6a205c923cab,Calle 51 con Carrera 24,crossing
+movi-ce1e220c73d0,Carrera 16 con Calle 6C,crossing
+movi-608683393b7c,Carrera 15 con Calle 4,crossing
+movi-442448ce67e3,Troncal del Magdalena con Carrera 5,crossing
+movi-933dc3005f8c,Carrera 13 con Diagonal 14 Sur,crossing
+movi-e995d39d007f,Carrera 15 con Calle 5,crossing
+movi-90d4fa4b7b0d,Carrera 16 con Calle 6B,crossing
+movi-246b7f1260a7,Diagonal 14 Sur con Carrera 13,crossing
+movi-b909bf58e179,Calle 2 con Carrera 15 Bis,crossing
+movi-84b4e95a8af3,Calle 8 con Carrera 17,crossing
+movi-20d5bbf45730,Avenida La Toma con Carrera 18,crossing
+movi-77813de9e7ea,Calle 2 con Carrera 15 Bis,crossing
+movi-f76fa179055a,Calle 7 con Carrera 17,crossing
+movi-327a90f02755,Calle 5 con Carrera 15A,crossing
+movi-8949bb2b65c2,Carrera 19 con Calle 17,crossing
+movi-adef7497982f,Calle 5 con Carrera 16,crossing
+movi-ce3eed2bdea5,Carrera 18 con Calle 11,crossing
+movi-a5cd5875b440,Calle 1G con Carrera 15A Bis,crossing
+movi-beeae630ffd1,Calle 51 con Carrera 26,crossing
+movi-7971b255e0cf,Calle 16 Sur con Carrera 13,crossing
+movi-fc055ee72b4c,Calle 1G con Carrera 15B,crossing
+movi-042716b59ebe,Carrera 19 con Calle 17,crossing
+movi-7e41392ef616,Calle 16 Sur con Carrera 17,crossing
+movi-30eb4f34aedc,Calle 2 Sur con Calle 2S,crossing
+movi-4f64a0000bbd,Avenida Buganviles con Carrera 19,crossing
+movi-b531da8b8b92,Calle 51 con Carrera 26,crossing
+movi-4439a8566eb1,Carrera 18 con Calle 6C,crossing
+movi-a5b19e5cc320,Carrera 20 con Calle 16,crossing
+movi-bd48a641dff4,Calle 12 con Carrera 20A,crossing
+movi-5526ddd0b19c,Calle 12 con Carrera 19A,crossing
+movi-823bc28df445,Avenida Máx Duque con Carrera 21,crossing
+movi-e8d0a52f69ea,Avenida Buganviles con Carrera 19,crossing
+movi-ca9e8199d7b1,Avenida Máx Duque con Carrera 20,crossing
+movi-a710410698b5,Calle 51 con Carrera 27,crossing
+movi-e4eb36f414b0,Calle 4B con Carrera 17,crossing
+movi-151ee0bd16da,Calle 51 con Carrera 27,crossing
+movi-f2059556d0e1,Calle 4B con Carrera 17,crossing
+movi-06125a860338,Calle 1D con Carrera 15D,crossing
+movi-08a38a719eeb,Carrera 18 con Calle 5,crossing
+movi-37296bda1cd9,Calle 18 con Carrera 22,crossing
+movi-41927408ad09,Calle 7 con Carrera 19,crossing
+movi-5fcf19a67874,Calle 1D con Carrera 15E,crossing
+movi-2d8a1e779e87,Calle 8 con Carrera 20,crossing
+movi-612b0a043021,Calle 2 con Carrera 16,crossing
+movi-382bc93015c7,Calle 2 con Carrera 16,crossing
+movi-03302f10df98,Barrio El Venado,neighbourhood
+movi-52710b3ebf51,Carrera 22 con Calle 24A Sur,crossing
+movi-3948c5d93c41,Calle 24 Sur con Carrera 22,crossing
+movi-585d82fe5a74,Carrera 20 con Calle 6A,crossing
+movi-7cb2ba0f353d,Calle 16 Sur con Carrera 21,crossing
+movi-1fd031047aee,Calle 5B con Carrera 20,crossing
+movi-127ddf545578,Barrio El Venado,neighbourhood
+movi-4cad712bdde2,Calle 26 Sur con Carrera 23A,crossing
+movi-27bf23a9022f,Calle 16 Sur con Carrera 21A,crossing
+movi-ffd3f7c1c330,Calle 12S con Carrera 21A,crossing
+movi-899926b24548,Calle 1Bis con Carrera 19,crossing
+movi-ad71fc930b6f,Calle 1Bis con Carrera 20,crossing
+movi-3b1c448d379e,Barrio Los Cipreses,neighbourhood
+movi-ebf1a60c2b89,Barrio Los Cipreses,neighbourhood
+movi-1860a50c07c3,Carrera 20 con Calle 4,crossing
+movi-b4331042a326,Carrera 22 con Calle 20 Sur,crossing
+movi-f7737bdc4549,Calle 17 Sur con Carrera 22,crossing
+movi-702ebbe86e06,Carrera 20 con Calle 4,crossing
+movi-4b4e4b375784,Calle 20A Sur con Carrera 22,crossing
+movi-0f5c4b3613bd,Calle 12 con Carrera 23D,crossing
+movi-bfa93e8c5d07,Calle 17 Sur con Carrera 22,crossing
+movi-44671e3132d1,Calle 11 con Carrera 23D,crossing
+movi-39cad08495c8,Calle 2 con Carrera 20,crossing
+movi-72b1427bf660,Avenida Máx Duque con Carrera 23A,crossing
+movi-7d25c5687745,Calle 2 con Carrera 20,crossing
+movi-5e2e4be0057d,Avenida Máx Duque con Carrera 23A,crossing
+movi-e225dfd3e303,Calle 8 con Carrera 23A,crossing
+movi-df835ece87a3,Calle 8 con Carrera 23A,crossing
+movi-61d08bb96011,Calle 18 con Carrera 24,crossing
+movi-ca8fc69775d1,Calle 51 - Barrio Los Cipreses,street and neighbourhood
+movi-813c8130f941,Carrera 25 con Calle 25D Sur,crossing
+movi-9ef097199c00,Calle 51 - Barrio Los Cipreses,street and neighbourhood
+movi-fbe956c379cd,Carrera 23 con Calle 16 Sur,crossing
+movi-ebfea7b957ee,Calle 16 Sur con Carrera 23,crossing
+movi-02c85f07e8bc,Carrera 25 con Calle 25 Sur,crossing
+movi-7dff6c3dc1fe,Barrio Trinidad,neighbourhood
+movi-aa550c51c525,Barrio Trinidad,neighbourhood
+movi-4e07b6b2e33a,Calle 26 Sur con Carrera 28,crossing
+movi-67b6f632c3d8,Barrio El Venado,neighbourhood
+movi-eec589ff3ea7,Barrio El Venado,neighbourhood
+movi-6d397ccbb320,Carrera 25 con Calle 22 Sur,crossing
+movi-b51acdec6321,Calle 26 Sur con Carrera 29,crossing
+movi-7b03cd2531c9,Calle 1C con Carrera 25,crossing
+movi-e32d38245e41,Avenida Buganviles con Carrera 26,crossing
+movi-172a6ef5bd61,Carrera 25 con Calle 20A Sur,crossing
+movi-0d830ae604c6,Carrera 25 con Calle 18 Sur,crossing
+movi-68e3561c9824,Avenida Buganviles con Carrera 26,crossing
+movi-0cfc502bfb58,Calle 1Bis con Carrera 23,crossing
+movi-9a8d404ccaa8,Carrera 25 con Calle 20A Sur,crossing
+movi-7b6e772756f1,Calle 1Bis con Carrera 26,crossing
+movi-b50c9416d205,Carrera 25 con Calle 18 Sur,crossing
+movi-b34b668aba79,Avenida Máx Duque con Carrera 25,crossing
+movi-81243515c56e,Avenida Máx Duque con Carrera 28,crossing
+movi-ccc8a24f78ad,Calle 19 Sur con Carrera 25,crossing
+movi-f34e38a13c75,Calle 12 con Carrera 25A,crossing
+movi-9eca21fc686e,Calle 19 Sur con Carrera 25,crossing
+movi-cc01658552ac,Calle 1E con Carrera 25,crossing
+movi-7c56a7710b2e,Calle 11 con Carrera 26A,crossing
+movi-0e4498b354f2,Calle 18E Sur con Carrera 25B,crossing
+movi-31855a1ccde3,Calle 2E con Carrera 24A,crossing
+movi-4b86d8537b0e,Carrera 25B con Calle 18E Sur,crossing
+movi-decaf8806ed2,Calle 2E con Carrera 25,crossing
+movi-d7aa01988843,Calle 26 Sur con Carrera 30,crossing
+movi-66bdbaa0987c,Calle 8 con Carrera 27,crossing
+movi-7406b4eb2710,Calle 8 con Carrera 27,crossing
+movi-f3d3718b23ca,Calle 18 con Carrera 27,crossing
+movi-0e263e658fc4,Calle 1B con Carrera 27,crossing
+movi-7d74f95149a0,Carrera 27 con Calle 1B Bis,crossing
+movi-f2b7f6b60773,Carrera 31 con Calle 23A Sur,crossing
+movi-1a199f91dba0,Avenida Buganviles con Carrera 29,crossing
+movi-e8281bda13af,Sector El Venado,neighbourhood
+movi-3bc44ace0102,Carrera 31 con Calle 23A Sur,crossing
+movi-3bdaab4d2137,Carrera 29 con Calle 13,crossing
+movi-77e070bab80c,Sector El Venado,neighbourhood
+movi-a70a5a3d8585,Calle 18BS con Carrera 29,crossing
+movi-a54a1c046c39,Carrera 29 con Calle 13,crossing
+movi-133219516db3,Calle 2E con Carrera 28,crossing
+movi-a12dae13fcfd,Avenida Máx Duque con Carrera 31,crossing
+movi-a083ca26d800,Calle 18BS con Carrera 30,crossing
+movi-325cc768463b,Calle 3 con Calle 2,crossing
+movi-6f4668cbdc3e,Calle 3 con Calle 2,crossing
+movi-bcaa288bd5eb,Calle 2E con Carrera 28A,crossing
+movi-61f2e28e2fc0,Avenida Buganviles con Carrera 29,crossing
+movi-2abed022ec5f,Avenida Máx Duque con Carrera 31,crossing
+movi-94e349a958ef,Calle 1D Diagonal con Carrera 27,crossing
+movi-a069c6b7f6a6,Calle 1D Diagonal con Carrera 27,crossing
+movi-e02d7d4fecb6,Calle 11 con Carrera 30,crossing
+movi-ef60a3eea88b,Carrera 30 con Calle 15,crossing
+movi-a75d8948699c,Carrera 28B con Calle 1A,crossing
+movi-95db84791c82,Calle 8 con Carrera 30,crossing
+movi-9dac371ee38d,Carrera 30 con Calle 15,crossing
+movi-ebb70a47a4a6,Calle 8 con Carrera 30,crossing
+movi-bee7d7ece65f,Carrera 31 con Calle 24 Sur,crossing
+movi-335270e65aec,Calle 1A con Carrera 28B,crossing
+movi-e2bc8c0f7d5a,Calle 18AS con Carrera 31,crossing
+movi-bed3cfd5bd02,Carrera 31 con Calle 18AS,crossing
+movi-04b0460a2aa8,Barrio San Andres,neighbourhood
+movi-7810c497b279,Avenida Máx Duque con Calle 23 Sur,crossing
+movi-780090d08751,Calle 24 Sur con Carrera 32A,crossing
+movi-243532180623,Carrera 30 con Calle 28A Sur,crossing
+movi-3ec3e49e3fd6,Carrera 32 con Calle 24 Sur,crossing
+movi-c012f41fad16,Calle 3 con Carrera 30,crossing
+movi-37af5ef161a8,Calle 3 con Carrera 30,crossing
+movi-1fd673c593ff,Barrio San Andres,neighbourhood
+movi-f77d58fe390e,Avenida Máx Duque con Calle 23 Sur,crossing
+movi-4b03c3a6e665,Calle 19 con Carrera 32,crossing
+movi-8d31a36dab25,Carrera 30A con Calle 2G,crossing
+movi-e52040af4cf8,Carrera 30 con Calle 2C Bis,crossing
+movi-63b15da82246,Calle 1D Diagonal con Carrera 30D,crossing
+movi-c286870de736,Calle 1D Diagonal con Carrera 30D,crossing
+movi-dc0576c4840e,Carrera 30A con Calle 2G,crossing
+movi-bcfb9336d28d,Calle 2C Bis con Carrera 30,crossing
+movi-ff601c04cf0d,Carrera 30A con Calle 2E,crossing
+movi-06e8593e8a5f,Avenida Buganviles con Carrera 32,crossing
+movi-9a38793e4916,Carrera 30A con Calle 2F,crossing
+movi-4588226a29ae,Avenida Buganviles con Carrera 32A,crossing
+movi-8949a7d9cdc1,Carrera 30 con Calle 1B,crossing
+movi-df6993e57a30,Carrera 32B con Carrera 33,crossing
+movi-ec8ea82481c2,Calle 24 Sur con Carrera 34,crossing
+movi-4d849364b880,Carrera 30 con Calle 1D,crossing
+movi-eca240b32f87,Carrera 34 con Calle 24 Sur,crossing
+movi-970f8daa974a,Calle 26AS con Carrera 33,crossing
+movi-c52b01ebc1b2,Calle 11 con Carrera 30A,crossing
+movi-a8a2d55609b8,Calle 11 con Carrera 34,crossing
+movi-46d4b811b519,Calle 1D Diagonal con Carrera 32Bis,crossing
+movi-53ffd8c0d8fc,Calle 19 Sur con Carrera 36,crossing
+movi-b744de3a9311,Carrera 33 con Calle 28A Sur,crossing
+movi-5a1f24d08daf,Calle 2B Bis con Carrera 32,crossing
+movi-6eb833eccaac,Calle 19 con Carrera 34B,crossing
+movi-2449d5d6b560,Calle 19 Sur con Carrera 37,crossing
+movi-1b873c9ba876,Calle 2B Bis con Carrera 32,crossing
+movi-d37eb71e3b65,Calle 19 con Carrera 34B,crossing
+movi-76e01dee7066,Calle 8 con Carrera 33,crossing
+movi-1dba8a4b2a9d,Calle 1D Diagonal con Carrera 32Bis,crossing
+movi-a4b68e2db151,Carrera 33 con Calle 28A Sur,crossing
+movi-3e0ccd30b823,Calle 8 con Carrera 33,crossing
+movi-84075d13800b,Calle 31 Sur con Carrera 30A,crossing
+movi-d183803f7641,Calle 24 Sur con Carrera 36,crossing
+movi-661da73e2961,Calle 24 Sur con Carrera 35A,crossing
+movi-38e826a7ce76,Carrera 30 con Carrera 30F,crossing
+movi-ed30df4accfb,Avenida Buganviles con Transversal 35,crossing
+movi-697282754422,Avenida Buganviles con Carrera 36A,crossing
+movi-fe1d38d7e019,Barrio Las Brisas,neighbourhood
+movi-dfb87825b975,Calle 31 Sur con Carrera 31B,crossing
+movi-f210639bc32a,Carrera 36 con Calle 25,crossing
+movi-69afac4f0a49,Barrio Las Brisas,neighbourhood
+movi-72960b6d21cd,Carrera 38 con Calle 20 Sur,crossing
+movi-49dc99fb1ab1,Carrera 38 con Calle 20 Sur,crossing
+movi-343ea0a35725,Carrera 36A con Calle 27B,crossing
+movi-a301f82e2fb3,Carrera 38 con Calle 20A Sur,crossing
+movi-f189179b9fc5,Carrera 36A con Calle 27B,crossing
+movi-a5efbc25d9ea,Calle 1D Diagonal con Carrera 34A,crossing
+movi-4f608afefda7,Calle 19 con Carrera 36,crossing
+movi-169b98759dae,Calle 2B Bis con Carrera 35,crossing
+movi-f7ce013ca117,Carrera 38 con Calle 20CS,crossing
+movi-add4d898ab38,Calle 1D Diagonal con Calle 1C,crossing
+movi-8e2b509b3bd8,Calle 2B Bis con Carrera 35,crossing
+movi-d5055d749eb6,Carrera 33 con Calle 31 Sur,crossing
+movi-356a18932a6a,Carrera 33 con Calle 31 Sur,crossing
+movi-4758bb63e1fa,Carrera 39 con Calle 20A Sur,crossing
+movi-988239979b04,Calle 24 Sur con Carrera 37,crossing
+movi-2423a87e92d9,Carrera 38 con Calle 23 Sur,crossing
+movi-e2a30acc8595,Calle 24 Sur con Carrera 38,crossing
+movi-5f667e83ffba,Carrera 38 con Calle 23 Sur,crossing
+movi-c14b66fb1c0c,Carrera 37 con Diagonal 20,crossing
+movi-32e17539e267,Carrera 33 con Calle 31 Sur,crossing
+movi-7be44e640b04,Carrera 36 con Calle 2B,crossing
+movi-815885067459,Barrio Oasis,neighbourhood
+movi-52dbb9dd7a88,Barrio Oasis,neighbourhood
+movi-103f3b161c6c,Calle 2B con Carrera 36,crossing
+movi-a5ce9d9f7147,Calle 2B con Carrera 36,crossing
+movi-50b325e6c951,Calle 19 con Carrera 38,crossing
+movi-4d56f6a04af1,Calle 19 con Carrera 38,crossing
+movi-57f3b9391564,Calle 8 con Carrera 36,crossing
+movi-c9d839db922d,Calle 8 con Carrera 37,crossing
+movi-7292df62c68c,Calle 31A Sur con Carrera 37,crossing
+movi-56d64d493a8a,Barrio Antonio Nariño,neighbourhood
+movi-7e0d5dd50fa9,Calle 31A Sur con Carrera 37,crossing
+movi-420f4d781537,Calle 2B con Carrera 38A,crossing
+movi-c1d4cac4e804,Calle 2B con Carrera 38A,crossing
+movi-765d067bb7e8,Carrera 33 - Sector Las Margaritas,street and neighbourhood
+movi-7716e54a962b,Barrio Las Brisas,neighbourhood
+movi-f2dfb2524fc4,Barrio Las Brisas,neighbourhood
+movi-e8363aa8f823,Carrera 39 con Calle 31A Sur,crossing
+movi-6e03453128c6,Calle 19 con Carrera 41B,crossing
+movi-9b6158029106,Calle 19 con Carrera 41B,crossing
+movi-0153a02263a3,Calle 8 con Carrera 40BIS,crossing
+movi-b018f6bc026e,Calle 8 con Carrera 40BIS,crossing
+movi-d5748d90d765,Carrera 33 con Calle 47 Sur,crossing
+movi-ffbc7d089d26,Carrera 33 con Calle 47 Sur,crossing
+movi-c8a9a398ade5,Calle 28 con Carrera 42A,crossing
+movi-337022a35d81,Calle 19 con Carrera 43B,crossing
+movi-669add5f858f,Calle 19 con Carrera 43B,crossing
+movi-6a4af87aed77,Carrera 43 con Calle 27A,crossing
+movi-b3106590296c,Sector La Mata,neighbourhood
+movi-7bbf7aba34dc,Sector La Mata,neighbourhood
+movi-c45efeb0d8bf,Calle 8 con Carrera 46,crossing
+movi-e886cd27f2d3,Calle 8 con Carrera 46,crossing
+movi-45c9e141c6bc,Carrera 45 con Calle 20A Bis,crossing
+movi-e23f6664fece,Carrera 45 con Calle 23A,crossing
+movi-0c273744c62b,Carrera 45 con Calle 25B,crossing
+movi-b5f470b687d9,Neiva-El Caguán - Barrio Las Margaritas,street and neighbourhood
+movi-6e8ba76a5737,Carrera 51 con Calle 27C,crossing
+movi-a5a00aeb1410,Carrera 51 con Calle 27A,crossing
+movi-359104a44474,Sector La Mata,neighbourhood
+movi-5c41f4a42d09,Carrera 46 con Calle 20A,crossing
+movi-c4e693df142a,Carrera 46 con Calle 22A,crossing
+movi-99acbf1cdcea,Sector La Mata,neighbourhood
+movi-69339a444b31,Carrera 46 con Calle 24B,crossing
+movi-886b660ed2ea,Calle 19 con Carrera 46,crossing
+movi-3a546a135a2e,Calle 19 con Carrera 47,crossing
+movi-43e153c75e4b,"Carrera 5 con Calle 5, Fortalecillas",crossing
+movi-2a2f8cb977c9,Carrera 51B con Carrera 51ABIS,crossing
+movi-8b5c0344549f,"Calle 5 con Carrera 4, Fortalecillas",crossing
+movi-2bae36ebee9c,Carrera 49A con Calle 23B,crossing
+movi-416fbb227e36,Sector Fortalecillas,neighbourhood
+movi-2306590ef6b0,Sector Fortalecillas,neighbourhood
+movi-1705c01fb1bd,Calle 8 con Carrera 47,crossing
+movi-4a1a35442453,Calle 8 con Carrera 47,crossing
+movi-c147cfd8d633,Carrera 51B con Calle 27B,crossing
+movi-5c9675056edb,"Calle 4 con Carrera 3A, Fortalecillas",crossing
+movi-349c98137357,Calle 30 con Carrera 51D,crossing
+movi-60d23734a43f,Calle 30 con Carrera 52,crossing
+movi-c4d061460e6f,Carrera 49A con Calle 20B,crossing
+movi-b5ba4d2b0b9e,Calle 19 con Carrera 49,crossing
+movi-73eb4a7f5f7e,Calle 19 con Carrera 49,crossing
+movi-120352cbf98b,"Calle 5 con Carrera 3, Fortalecillas",crossing
+movi-29bfbb5edd13,Sector Fortalecillas,neighbourhood
+movi-bd3227189d43,Sector Fortalecillas,neighbourhood
+movi-c09efda7b51f,Carrera 52 con Calle 26A,crossing
+movi-8d69b23072a8,Carrera 52A con Calle 28,crossing
+movi-e0084bc39ba5,"Carrera 2 con Calle 2, Fortalecillas",crossing
+movi-546a096d5b43,Carrera 52 con Calle 26A,crossing
+movi-d5d9e15c012d,"Carrera 2 con Diagonal 1, Fortalecillas",crossing
+movi-36636f02461b,Carrera 52 con Calle 24,crossing
+movi-83e6d370d88d,"Carrera 2 con Diagonal 1, Fortalecillas",crossing
+movi-233b3644b092,Carrera 52 con Calle 23,crossing
+movi-07e8345fe62a,Calle 19 con Carrera 51,crossing
+movi-998df27118cc,Carrera 52 con Calle 20B,crossing
+movi-c836fe97ffda,Calle 19 con Carrera 51,crossing
+movi-7efaebd68c97,Calle 22 con Carrera 52A,crossing
+movi-237c823c4a19,Neiva-El Caguán - Sector San Rafael,street and neighbourhood
+movi-d1327efeb976,Carrera 52 con Calle 20B,crossing
+movi-3aee04f13ef4,Calle 8 con Carrera 48,crossing
+movi-4ec98d9310fe,Calle 8 con Carrera 48,crossing
+movi-f4f433eab479,Carrera 52 con Calle 18A,crossing
+movi-f7b2aa235d57,Calle 19 con Carrera 52,crossing
+movi-737cbf2000f7,Carrera 52 con Calle 17B,crossing
+movi-4929986dd9df,Carrera 52 con Calle 16,crossing
+movi-c2c2e77df600,Carrera 52 con Calle 16,crossing
+movi-2f60bdb3d684,Calle 19 con Carrera 54,crossing
+movi-93878d12dc8e,Calle 21 con Carrera 54,crossing
+movi-a2779aadca3a,Carrera 52 con Calle 11,crossing
+movi-d148489104fe,Calle 18A con Carrera 54,crossing
+movi-edd475b4a45f,Carrera 52 con Calle 11,crossing
+movi-6a9972afac38,Calle 22 con Carrera 55,crossing
+movi-eafe8e913986,Carrera 55 con Calle 18B,crossing
+movi-5106111cb4d7,Neiva-El Caguán - Sector Waterloo,street and neighbourhood
+movi-bcabbd842302,Calle 21 con Carrera 58,crossing
+movi-472135189763,Calle 22 con Carrera 58,crossing
+movi-51c703fc7b08,Neiva-El Caguán - Sector Waterloo,street and neighbourhood
+movi-ae825777e3e6,"Carrera 33 con Carrera 1, El Caguán",crossing
+movi-b5bb8ff9381f,"Carrera 33 con Carrera 2, El Caguán",crossing
+movi-7396e1f1a211,"Carrera 5 con Calle 3A, El Caguán",crossing
+movi-936e7de031f3,"Carrera 5 con Calle 4, El Caguán",crossing
+movi-34fa939f66e2,"Calle 2 con Carrera 5, El Caguán",crossing
+movi-36805da789b4,"Carrera 6 con Calle 3A, El Caguán",crossing
+movi-93a5690e7475,"Calle 3A con Carrera 7A, El Caguán",crossing
+movi-93f2605420d5,"Calle 4 con Carrera 8, El Caguán",crossing
+movi-17bd8b0909b0,"Calle 3A con Carrera 9, El Caguán",crossing
+movi-41dde50daa34,"Calle 4 con Calle 3A, El Caguán",crossing
+movi-c27dc04deb34,Sector El Triunfo,neighbourhood
+movi-204586a2279d,Sector El Triunfo,neighbourhood
+movi-18cfba1b180a,Sector El Triunfo,neighbourhood
+movi-0dadbb199a9c,Sector El Triunfo,neighbourhood
