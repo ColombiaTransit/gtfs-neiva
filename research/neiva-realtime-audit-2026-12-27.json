@@ -1,0 +1,349 @@
+{
+  "catalog_fields": [
+    "enabled",
+    "frecuenciaDomFest",
+    "frecuenciaLunVie",
+    "frecuenciaSab",
+    "horarioDomFest",
+    "horarioLunVie",
+    "horarioSab",
+    "llegada",
+    "nameRoute",
+    "numRuta",
+    "salida",
+    "sitios",
+    "sitiosExtend"
+  ],
+  "catalog_rows": 17,
+  "catalog_sha256": "6bd12405f6aaabce059bafca070d1a53259ae915969e18891002f19093f34965",
+  "crosswalk": [
+    {
+      "candidate_shape_ids": [
+        "106-0",
+        "106-1"
+      ],
+      "catalog_index": [
+        2
+      ],
+      "gtfs_route_id": "106",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 219,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 2,
+      "salida_points": 200,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "110-0",
+        "110-1"
+      ],
+      "catalog_index": [
+        14
+      ],
+      "gtfs_route_id": "110",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 208,
+      "llegada_three_element_arrays": 208,
+      "salida_invalid_or_null": 0,
+      "salida_points": 257,
+      "salida_three_element_arrays": 257
+    },
+    {
+      "candidate_shape_ids": [
+        "112-0",
+        "112-1"
+      ],
+      "catalog_index": [
+        4
+      ],
+      "gtfs_route_id": "112",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 172,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 167,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "146-0",
+        "146-1"
+      ],
+      "catalog_index": [
+        1
+      ],
+      "gtfs_route_id": "146",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 108,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 111,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "210-0",
+        "210-1"
+      ],
+      "catalog_index": [
+        16
+      ],
+      "gtfs_route_id": "210",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 276,
+      "llegada_three_element_arrays": 276,
+      "salida_invalid_or_null": 0,
+      "salida_points": 240,
+      "salida_three_element_arrays": 240
+    },
+    {
+      "candidate_shape_ids": [
+        "246-0",
+        "246-1"
+      ],
+      "catalog_index": [
+        13
+      ],
+      "gtfs_route_id": "246",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 229,
+      "llegada_three_element_arrays": 229,
+      "salida_invalid_or_null": 0,
+      "salida_points": 178,
+      "salida_three_element_arrays": 178
+    },
+    {
+      "candidate_shape_ids": [
+        "247-0",
+        "247-1"
+      ],
+      "catalog_index": [
+        17
+      ],
+      "gtfs_route_id": "247",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 244,
+      "llegada_three_element_arrays": 244,
+      "salida_invalid_or_null": 0,
+      "salida_points": 269,
+      "salida_three_element_arrays": 269
+    },
+    {
+      "candidate_shape_ids": [
+        "248-0",
+        "248-1"
+      ],
+      "catalog_index": [
+        3
+      ],
+      "gtfs_route_id": "248",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 152,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 166,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "641-0",
+        "641-1"
+      ],
+      "catalog_index": [
+        7
+      ],
+      "gtfs_route_id": "641",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 367,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 559,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "910-0",
+        "910-1"
+      ],
+      "catalog_index": [
+        8
+      ],
+      "gtfs_route_id": "910",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 312,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 270,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "936-0",
+        "936-1"
+      ],
+      "catalog_index": [
+        9
+      ],
+      "gtfs_route_id": "936",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 295,
+      "llegada_three_element_arrays": 295,
+      "salida_invalid_or_null": 0,
+      "salida_points": 307,
+      "salida_three_element_arrays": 307
+    },
+    {
+      "candidate_shape_ids": [
+        "938-0",
+        "938-1"
+      ],
+      "catalog_index": [
+        12
+      ],
+      "gtfs_route_id": "938",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 196,
+      "llegada_three_element_arrays": 196,
+      "salida_invalid_or_null": 0,
+      "salida_points": 202,
+      "salida_three_element_arrays": 202
+    },
+    {
+      "candidate_shape_ids": [
+        "941-0",
+        "941-1"
+      ],
+      "catalog_index": [
+        11
+      ],
+      "gtfs_route_id": "941",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 202,
+      "llegada_three_element_arrays": 202,
+      "salida_invalid_or_null": 0,
+      "salida_points": 258,
+      "salida_three_element_arrays": 258
+    },
+    {
+      "candidate_shape_ids": [
+        "946-0",
+        "946-1"
+      ],
+      "catalog_index": [
+        10
+      ],
+      "gtfs_route_id": "946",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 131,
+      "llegada_three_element_arrays": 131,
+      "salida_invalid_or_null": 0,
+      "salida_points": 154,
+      "salida_three_element_arrays": 154
+    },
+    {
+      "candidate_shape_ids": [
+        "947-0",
+        "947-1"
+      ],
+      "catalog_index": [
+        15
+      ],
+      "gtfs_route_id": "947",
+      "llegada_invalid_or_null": 0,
+      "llegada_points": 280,
+      "llegada_three_element_arrays": 280,
+      "salida_invalid_or_null": 0,
+      "salida_points": 245,
+      "salida_three_element_arrays": 245
+    },
+    {
+      "candidate_shape_ids": [
+        "949-0",
+        "949-1"
+      ],
+      "catalog_index": [
+        5
+      ],
+      "gtfs_route_id": "949",
+      "llegada_invalid_or_null": 2,
+      "llegada_points": 207,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 187,
+      "salida_three_element_arrays": 0
+    },
+    {
+      "candidate_shape_ids": [
+        "999-0",
+        "999-1"
+      ],
+      "catalog_index": [
+        6
+      ],
+      "gtfs_route_id": "999",
+      "llegada_invalid_or_null": 1,
+      "llegada_points": 196,
+      "llegada_three_element_arrays": 0,
+      "salida_invalid_or_null": 1,
+      "salida_points": 223,
+      "salida_three_element_arrays": 0
+    }
+  ],
+  "enabled_rows": 17,
+  "frequency_values": {
+    "frecuenciaDomFest": {
+      "x": 17
+    },
+    "frecuenciaLunVie": {
+      "x": 17
+    },
+    "frecuenciaSab": {
+      "x": 17
+    }
+  },
+  "geometry_totals_matched_routes": {
+    "llegada_invalid_or_null": 9,
+    "llegada_points": 3794,
+    "llegada_three_element_arrays": 2061,
+    "salida_invalid_or_null": 9,
+    "salida_points": 3993,
+    "salida_three_element_arrays": 2110
+  },
+  "hour_values": {
+    "horarioDomFest": {
+      "[\"05:00\", \"08:00\"]": 17
+    },
+    "horarioLunVie": {
+      "[\"05:00\", \"10:00\"]": 17
+    },
+    "horarioSab": {
+      "[\"05:00\", \"05:00\"]": 1,
+      "[\"05:00\", \"10:00\"]": 16
+    }
+  },
+  "release_sha256": "92b34e656ba448b0f976a5d35fcba83cbb361e464dfca41c4c88db0bbbd0d171",
+  "static": {
+    "feed_info": [
+      {
+        "feed_contact_url": "https://github.com/ColombiaTransit/gtfs-neiva/issues",
+        "feed_end_date": "20270321",
+        "feed_lang": "es",
+        "feed_publisher_name": "ColombiaTransit",
+        "feed_publisher_url": "https://colombiatransit.co",
+        "feed_start_date": "20261222",
+        "feed_version": "20261222"
+      }
+    ],
+    "frequency_exact_times": {
+      "0": 238
+    },
+    "routes": 17,
+    "shape_points": 7639,
+    "shapes": 34,
+    "stops": 492,
+    "trips": 102
+  },
+  "static_routes_unmatched": [],
+  "unmatched_or_duplicate_labels": []
+}
