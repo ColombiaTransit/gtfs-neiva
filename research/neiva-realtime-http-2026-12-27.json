@@ -1,0 +1,25 @@
+{
+  "url": "https://rutas-busetas-yopal-default-rtdb.firebaseio.com/features/neiva/rutas.json",
+  "started_utc": "2026-12-27T09:16:09.725579+00:00",
+  "status": 200,
+  "bytes": 256362,
+  "sha256": "6bd12405f6aaabce059bafca070d1a53259ae915969e18891002f19093f34965",
+  "json_type": "list",
+  "records": 17,
+  "fields": [
+    "enabled",
+    "frecuenciaDomFest",
+    "frecuenciaLunVie",
+    "frecuenciaSab",
+    "horarioDomFest",
+    "horarioLunVie",
+    "horarioSab",
+    "llegada",
+    "nameRoute",
+    "numRuta",
+    "salida",
+    "sitios",
+    "sitiosExtend"
+  ],
+  "completed_utc": "2026-12-27T09:16:14.639339+00:00"
+}

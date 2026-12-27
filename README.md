@@ -36,6 +36,10 @@ The former MIGO website, setpmigo.com, no longer belongs to the operator and red
 
 The older prereleases `v0.1.0-alpha.1` and `source-editor-20261210` are drafts for editing, not feeds for passengers.
 
+## Realtime research
+
+- [GTFS-Realtime investigation (27 December 2026)](research/neiva-realtime-2026-12-27.md) and [aggregate route crosswalk](research/neiva-realtime-audit-2026-12-27.json). No operational realtime endpoint verified; the official SGCF/SIU rollout is a follow-up lead.
+
 ## Next steps
 
 - Ask SETP Neiva for the current operating plan, with stops and headways per route. A [request](research/service/solicitud-informacion.md) is drafted.
